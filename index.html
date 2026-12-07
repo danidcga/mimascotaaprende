@@ -58,12 +58,12 @@ button:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.2)}
 #wardBtn{background:var(--pink)!important}#feedBtn{background:var(--orange)!important}#chgBtn{background:var(--green)!important}
 .opts button:nth-child(1):not(.ok):not(.no){background:var(--blue)}.opts button:nth-child(2):not(.ok):not(.no){background:var(--pink)}.opts button:nth-child(3):not(.ok):not(.no){background:#ffd23f;color:#2b2b3a}
 .top button,.langb{background:var(--purple)}.mg{background:var(--purple)}.ch{background:var(--bg);border-radius:20px;padding:12px;margin:10px 0}
-#gOpts button,#gOpts button:nth-child(n){background:var(--purple)!important;color:#fff!important}@keyframes shk{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}@keyframes shk2{0%,100%{transform:rotate(0) translateX(0)}20%{transform:rotate(-12deg) translateX(-6px)}60%{transform:rotate(12deg) translateX(6px)}}@keyframes pop{0%{transform:scale(.3);opacity:0}60%{transform:scale(1.15);opacity:1}100%{transform:scale(1)}}.hb{display:block;margin:10px auto;background:none!important;box-shadow:none!important;padding:0;min-height:0}.hb svg{width:230px;height:230px}.hb.s1 svg{animation:shk .45s infinite}.hb.s2 svg{animation:shk2 .3s infinite}.pop svg{animation:pop .7s ease-out}@keyframes blk{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}.blink{transform-box:fill-box;transform-origin:50% 50%;animation:blk 3.4s infinite}@keyframes mcl{0%,55%,100%{opacity:1}60%,85%{opacity:0}}@keyframes mop{0%,55%,100%{opacity:0}60%,85%{opacity:1}}.mc{animation:mcl 2.6s infinite}.mo{animation:mop 2.6s infinite}html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;overscroll-behavior:none;-webkit-tap-highlight-color:transparent}input{-webkit-user-select:text;user-select:text}.hide{display:none}#stars{font-size:1.35rem;letter-spacing:0;white-space:nowrap}
+#gOpts button,#gOpts button:nth-child(n){background:var(--purple)!important;color:#fff!important}@keyframes shk{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}@keyframes shk2{0%,100%{transform:rotate(0) translateX(0)}20%{transform:rotate(-12deg) translateX(-6px)}60%{transform:rotate(12deg) translateX(6px)}}@keyframes pop{0%{transform:scale(.3);opacity:0}60%{transform:scale(1.15);opacity:1}100%{transform:scale(1)}}.hb{display:block;margin:10px auto;background:none!important;box-shadow:none!important;padding:0;min-height:0}.hb svg{width:230px;height:230px}.hb.s1 svg{animation:shk .45s infinite}.hb.s2 svg{animation:shk2 .3s infinite}.pop svg{animation:pop .7s ease-out}@keyframes blk{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}.blink{transform-box:fill-box;transform-origin:50% 50%;animation:blk 3.4s infinite}@keyframes mcl{0%,55%,100%{opacity:1}60%,85%{opacity:0}}@keyframes mop{0%,55%,100%{opacity:0}60%,85%{opacity:1}}.mc{animation:mcl 2.6s infinite}.mo{animation:mop 2.6s infinite}html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;overscroll-behavior:none;-webkit-tap-highlight-color:transparent}input{-webkit-user-select:text;user-select:text}.hd h1{font-size:1.15rem!important}.hd .langb{padding:6px 9px;min-height:44px}.hd>div:first-child>span{font-size:1.4rem!important}.m2{display:block;width:100%;margin:10px 0;font-size:1.5rem;min-height:64px}#frScene svg{width:220px}.hide{display:none}#stars{font-size:1.35rem;letter-spacing:0;white-space:nowrap}
 </style>
 </head>
 <body>
 <main>
-<div class="hd"><div style="display:flex;align-items:center;gap:6px;min-width:0"><span style="font-size:1.8rem">🌈</span><h1 data-t="title" style="font-size:1.5rem"></h1></div><div style="display:flex;gap:6px"><button class="langb" id="snd">🔊</button><button class="langb" id="lang">🌐 EN</button></div></div>
+<div class="hd"><div style="display:flex;align-items:center;gap:6px;min-width:0"><span style="font-size:1.8rem">🌈</span><h1 data-t="title" style="font-size:1.5rem"></h1></div><div style="display:flex;gap:6px"><button class="langb" id="menuBtn" aria-label="Menu" style="background:var(--orange)">🏠</button><button class="langb" id="snd">🔊</button><button class="langb" id="lang">🌐 EN</button></div></div>
 
 <section id="who" class="card hide">
   <p style="font-size:1.6rem" data-t="whoT"></p>
@@ -75,14 +75,14 @@ button:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.2)}
 </section>
 
 <section id="grad" class="card hide">
-  <div class="top"><button class="bk">🏠</button></div>
+  <div class="top"><button class="bk">⬅</button></div>
   <div class="mascot" id="gradPet"></div>
   <p style="font-size:1.4rem" id="gradT"></p>
   <div class="opts two" style="grid-template-columns:1fr"><button id="gradYes" style="background:var(--green)"></button></div>
 </section>
 
 <section id="hab" class="card hide">
-  <div class="top"><button class="bk">🏠</button><span style="font-size:1.4rem" data-t="habT"></span></div>
+  <div class="top"><button class="bk">⬅</button><span style="font-size:1.4rem" data-t="habT"></span></div>
   <div class="tabs" id="habTabs"></div>
   <div id="habScene"></div>
   <p id="habMsg" class="msg"></p>
@@ -92,7 +92,7 @@ button:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.2)}
 </section>
 
 <section id="party" class="card hide">
-  <div class="top"><button class="bk">🏠</button><span style="font-size:1.4rem" id="partyT"></span></div>
+  <div class="top"><button class="bk">⬅</button><span style="font-size:1.4rem" id="partyT"></span></div>
   <div id="partyScene"></div>
   <p id="partyMsg" class="msg"></p>
 </section>
@@ -105,7 +105,7 @@ button:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.2)}
 </section>
 
 <section id="pick" class="card hide">
-  <div class="top"><button class="bk" id="pickBk">🏠</button><button id="pickHear">🔊</button></div>
+  <div class="top"><button class="bk" id="pickBk">⬅</button><button id="pickHear">🔊</button></div>
   <p style="font-size:1.6rem" data-t="pickT"></p><p data-t="pickS"></p>
   <div class="eggs" id="eggs"></div>
 </section>
@@ -125,19 +125,38 @@ button:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.2)}
 </section>
 
 <section id="game" class="hide">
-  <div class="top"><button class="bk">🏠</button><span class="stars" id="stars"></span><button id="hear">🔊</button></div>
+  <div class="top"><button class="bk">⬅</button><span class="stars" id="stars"></span><button id="hear">🔊</button></div>
   <div class="card"><div class="mascot" id="mascotBox"></div><div class="big" id="prompt"></div><div class="opts" id="opts"></div><div class="msg" id="msg"></div><button class="mg" id="magicBtn" data-t="mg" style="display:none"></button><div id="magic" class="hide"></div></div>
 </section>
 
+<section id="menu" class="card hide">
+  <p id="menuT" style="font-size:1.7rem;font-weight:bold;margin:6px"></p>
+  <button class="m2" id="mnPlay" style="background:var(--green)"></button>
+  <button class="m2" id="mnPets" style="background:var(--pink)"></button>
+  <button class="m2" id="mnWard" style="background:var(--purple)"></button>
+  <button class="m2" id="mnHab" style="background:var(--blue)"></button>
+  <p id="mnNote" style="font-size:1rem;margin:10px 0 0;opacity:.85"></p>
+  <button id="mnReset" style="background:none;color:var(--ink);box-shadow:none;font-size:.85rem;min-height:36px;opacity:.55;margin-top:10px;width:100%;user-select:none;-webkit-user-select:none"></button>
+</section>
+
+<section id="free" class="card hide">
+  <div class="top"><button id="frBk">⬅</button><span id="frT" style="font-size:1.3rem"></span></div>
+  <div class="tabs" id="frTabs"></div>
+  <div class="mascot" id="frScene" style="cursor:pointer"></div>
+  <p id="frName" style="font-size:1.5rem;font-weight:bold;margin:2px"></p>
+  <p id="frMsg" class="msg" style="font-size:1.1rem;min-height:0"></p>
+  <div id="frDress" class="ch"></div>
+</section>
+
 <section id="ward" class="card hide">
-  <div class="top"><button class="bk">🏠</button></div>
+  <div class="top"><button class="bk">⬅</button></div>
   <div class="mascot" id="wardPet"></div><p data-t="wardT" style="font-size:1.3rem"></p><p class="small" id="eggNote"></p>
   <div class="grid" id="wardGrid"></div>
   <div class="grid hide" id="skinGrid"></div>
 </section>
 
 <section id="chal" class="card hide">
-  <div class="top"><button class="bk">🏠</button></div>
+  <div class="top"><button class="bk">⬅</button></div>
   <h2 data-t="chT"></h2><p id="chNote" style="font-size:1.1rem"></p>
   <div id="chBody"></div>
 </section>
@@ -193,7 +212,7 @@ function rnd(n){return Math.floor(Math.random()*n)}
 function t(k){return TX[lang][k]}
 function p1(a){return a[rnd(a.length)]}
 function shuffle(a){return a.sort(function(){return Math.random()-.5})}
-var VOICES=[];
+var VOICES=[],epoch=0;function LL(a,b){return lang==="es"?a:b}
 function loadVoices(){try{VOICES=speechSynthesis.getVoices()||[]}catch(e){}}
 try{loadVoices();if(window.speechSynthesis)speechSynthesis.onvoiceschanged=loadVoices}catch(e){}
 var FEM={es:["paulina","sabina","dalia","paloma","lupe","marisol","sofia","sofía","elena","helena","laura","monica","mónica","luciana","valentina","camila","female","mujer","google español de estados unidos","google español"],en:["samantha","ava","allison","susan","karen","tessa","moira","serena","zira","aria","jenny","libby","sonia","emma","hazel","female","google us english","google uk english female"]};
@@ -248,7 +267,7 @@ function praise(){var g=gend,n=name,es=lang==="es",L;
  else{L=["Very good!","Bravo!","Cool!","Suuuper!","Yippee!","Hooray!","Keep it up!","Super!","That's it!","Awesome!","Fantastic!","Wonderful!","You did it!","Great job!","Yay!","Let's go, friend!","High five!","Wow!","Excellent!","Perfect!","You are learning so much!"];if(n)L=L.concat(["Hooray, "+n+"!","Let's go, "+n+"!","Super, "+n+"!","Keep it up, "+n+"!"])}
  return L}
 function pr(){var L=praise(),x,k=0;do{x=p1(L);k++}while(x===lastP&&k<20);lastP=x;return x}
-function afterSay(fn,min){var t0=Date.now();(function chk(){var busy=false;try{busy=window.speechSynthesis&&(speechSynthesis.speaking||speechSynthesis.pending)}catch(e){}var el=Date.now()-t0;if(el<min||(busy&&el<14000))setTimeout(chk,200);else setTimeout(fn,1100)})()}
+function afterSay(fn,min){var t0=Date.now(),ep=epoch;(function chk(){if(ep!==epoch)return;var busy=false;try{busy=window.speechSynthesis&&(speechSynthesis.speaking||speechSynthesis.pending)}catch(e){}var el=Date.now()-t0;if(el<min||(busy&&el<14000))setTimeout(chk,200);else setTimeout(function(){if(ep===epoch)fn()},1100)})()}
 function doneC(){return(prog.read>=7?1:0)+(prog.add>=7?1:0)+(prog.sub>=7?1:0)}
 function stage(){return Math.min(3,1+doneC())}
 var NT={es:{head:"🌟 ¡Para crecer, ayúdame a superar estos desafíos!",read:"📖 Leer",add:"➕ Sumas",sub:"➖ Restas",fin:"🏆 ¡Desafío final!",hint:"Cada juego se completa con 7 respuestas buenas. ¡Completa los tres para que tu amigo crezca!",hint3:"¡Tu amigo ya es fuerte! Haz el desafío final para que se reúna con su familia.",strong:"¡Ya estoy fuerte! Para reunirme con mi familia, ¡ayúdame con el desafío final!",go:"🏆 ¡Vamos al desafío!",fm:"¡Lo lograste! ¡Tu amigo ya está con su familia! 🎉",gm:"Juegos completados: "},en:{head:"🌟 To grow, help me beat these challenges!",read:"📖 Read",add:"➕ Add",sub:"➖ Subtract",fin:"🏆 Final challenge!",hint:"Each game is complete after 7 right answers. Finish all three so your friend grows!",hint3:"Your friend is strong now! Do the final challenge to join its family.",strong:"I am strong now! To join my family, help me with the final challenge!",go:"🏆 Let us go!",fm:"You did it! Your friend is joining its family! 🎉",gm:"Games completed: "}};function n_(k){return NT[lang][k]}
@@ -313,11 +332,12 @@ function svgS(i,m,st){
 function mascot(m,s){var b=$("mascotBox");b.className="mascot"+(m==="cheer"?" hop":"");b.innerHTML=svgS(pet,m,stage())+'<div class="bubble">'+s+'</div>'}
 function applyLang(){document.querySelectorAll("[data-t]").forEach(function(e){e.textContent=t(e.getAttribute("data-t"))});$("lang").textContent=t("lang");document.documentElement.lang=lang}
 function go(v){
- curView=v;["who","pick","home","game","ward","chal","grad","hab","party","hatch"].forEach(function(x){$(x).className=x===v?"card":"hide"});
+ curView=v;epoch++;["who","pick","home","game","ward","chal","grad","hab","party","hatch","menu","free"].forEach(function(x){$(x).className=x===v?"card":"hide"});
  if(v==="game")$("game").className="";
+ $("menuBtn").style.display=(v==="who"||v==="hatch"||v==="menu")?"none":"";
  $("lang").style.display=(v==="game")?"none":"";$("snd").style.display=(v==="game")?"none":"";
  if(v==="who")drawWho();
- if(v==="pick"){drawEggs();say(t("pickSay"))}if(v==="chal")drawChal();if(v==="home")drawHome();if(v==="ward")drawWard();if(v==="grad")drawGrad();if(v==="hab")drawHab();if(v==="party")drawParty();if(v==="hatch")drawHatch();
+ if(v==="pick"){drawEggs();say(t("pickSay"))}if(v==="chal")drawChal();if(v==="home")drawHome();if(v==="ward")drawWard();if(v==="grad")drawGrad();if(v==="hab")drawHab();if(v==="party")drawParty();if(v==="hatch")drawHatch();if(v==="menu")drawMenu();if(v==="free")drawFree();
 }
 var selG="";
 function drawWho(){$("nameIn").value=name;selG=gend;document.querySelectorAll("#gOpts button").forEach(function(b){b.className="gb"+(b.getAttribute("data-g")===selG?" sel":"")});if(!gend)say(t("whoSay"))}
@@ -504,7 +524,7 @@ function pick(b,v){
   $("msg").textContent=s+" "+FOOD[pet];say(s);mascot("cheer",s);var fe=document.createElement("span");fe.className="fd";fe.textContent=FOOD[pet];$("mascotBox").appendChild(fe);
   if(withSnd&&!doneNow&&!fin)setTimeout(function(){critter(pet,1.3)},900);
   if(fin)afterSay(graduate,3500);
-  else if(doneNow){if(d1>=3)afterSay(function(){critter(pet,1.4);setTimeout(function(){critter(pet,1.15)},900);setTimeout(function(){critter(pet,1.5)},1800);setTimeout(function(){go("grad")},3200)},1800);else{setTimeout(function(){critter(pet,1.5)},900);afterSay(function(){go("home")},3000)}}
+  else if(doneNow){if(d1>=3)afterSay(function(){critter(pet,1.4);setTimeout(function(){critter(pet,1.15)},900);setTimeout(function(){critter(pet,1.5)},1800);setTimeout(function(){if(curView==="game")go("grad")},3200)},1800);else{setTimeout(function(){critter(pet,1.5)},900);afterSay(function(){go("home")},3000)}}
   else afterSay(nextQ,2600);
  }else{b.className="no";var e=p1(TR[lang]);$("msg").textContent=e+" 💪";say(e);mascot("happy",e)}
 }
@@ -514,6 +534,45 @@ document.querySelectorAll(".bk").forEach(function(b){b.onclick=function(){try{sp
 $("hear").onclick=function(){say(speakText)};
 $("lang").onclick=function(){lang=lang==="es"?"en":"es";save();applyLang();if(curView==="who"){say(t("whoSay"));return}go(curView)};
 $("wardBtn").onclick=function(){go("ward")};$("chBtn").onclick=function(){start("final")};$("habBtn").onclick=function(){go("hab")};$("editBtn").onclick=function(){go("who")};$("gradYes").onclick=function(){start("final")};$("habNew").onclick=function(){go("pick")};(function(){var tm=null,rb=$("resetBtn");function stop(){if(tm){clearTimeout(tm);tm=null}}rb.onpointerdown=function(){stop();tm=setTimeout(function(){name="";gend="";grads=[];pet=null;egg=0;pts=0;total=0;food=0;worn=null;skin=null;prog={read:0,add:0,sub:0,fin:0};order=[];opened=[];save();go("who")},1800)};rb.onpointerup=stop;rb.onpointerleave=stop;rb.onpointercancel=stop})();$("habScene").onclick=function(){if(grads.length){justGrad=true;drawHab()}};$("snd").onclick=function(){snd=!snd;save();$("snd").textContent=snd?"🔊":"🔇";if(snd)munch()};document.querySelectorAll("#gOpts button").forEach(function(b){b.onclick=function(){selG=b.getAttribute("data-g");document.querySelectorAll("#gOpts button").forEach(function(x){x.className="gb"+(x===b?" sel":"")})}});$("whoGo").onclick=function(){name=$("nameIn").value.trim();gend=selG||"n";save();var m=lang==="es"?"¡Hola"+(name?", "+name:"")+"!":"Hi"+(name?", "+name:"")+"!";say(m);go(pet===null?(grads.length>=10?"hab":"pick"):"home")};$("magicBtn").onclick=openMagic;$("pickHear").onclick=function(){say(t("pickSay"))};
+var freeIdx=-1;
+function resetAll(){name="";gend="";grads=[];pet=null;egg=0;pts=0;total=0;food=0;worn=null;skin=null;prog={read:0,add:0,sub:0,fin:0};order=[];opened=[];freeIdx=-1;save();go("who")}
+function drawMenu(){
+ $("menuT").textContent=LL("🏠 Menú principal","🏠 Main menu");
+ var pl=$("mnPlay");
+ if(pet!==null){pl.textContent=LL("▶ Seguir con ","▶ Keep going with ")+SPE[pet]+" "+NAMES[lang][pet];pl.style.display=""}
+ else if(grads.length>=10){pl.textContent=LL("🎉 ¡Fiesta de los 10 amigos!","🎉 Party of the 10 friends!");pl.style.display=""}
+ else{pl.textContent=LL("🥚 Escoger nuevo amigo","🥚 Pick a new friend");pl.style.display=""}
+ $("mnPets").textContent=LL("🐾 Mis mascotas","🐾 My pets");
+ $("mnWard").textContent=LL("👕 Cambiar la ropa","👕 Change outfits");
+ $("mnHab").textContent=LL("🏞️ Hábitat","🏞️ Habitat");
+ $("mnNote").textContent=grads.length?LL("Tus mascotas ya crecieron: aquí solo juegan y se cambian de ropa, sin crecer ni ganar premios nuevos.","Your pets are all grown up: here they just play and change outfits, with no growing or new prizes."):"";
+ $("mnReset").textContent=LL("🔄 Reiniciar todo (solo adultos: mantén presionado)","🔄 Start over (adults only: hold)");
+}
+function drawFree(){
+ $("frT").textContent=LL("🐾 Mis mascotas","🐾 My pets");
+ var tb=$("frTabs"),sc=$("frScene"),dr=$("frDress");
+ if(!grads.length){tb.innerHTML="";sc.innerHTML="";$("frName").textContent="";dr.className="hide";$("frMsg").textContent=LL("¡Aún no tienes mascotas adultas! Ayuda a tu amigo a crecer y a reunirse con su familia para ganar ropa 🎁","You have no grown-up pets yet! Help your friend grow and join its family to win outfits 🎁");return}
+ if(freeIdx<0||freeIdx>=grads.length)freeIdx=grads.length-1;
+ var cnt={},h="";
+ grads.forEach(function(g,i){cnt[g.a]=(cnt[g.a]||0)+1;var tot=grads.filter(function(x){return x.a===g.a}).length;h+='<button data-i="'+i+'" style="font-size:1.4rem;min-height:48px;padding:4px 10px;background:'+(i===freeIdx?'var(--green)':'var(--purple)')+'">'+SPE[g.a]+(tot>1?cnt[g.a]:"")+'</button>'});
+ tb.innerHTML=h;
+ tb.querySelectorAll("[data-i]").forEach(function(b){b.onclick=function(){freeIdx=+b.getAttribute("data-i");drawFree()}});
+ var g=grads[freeIdx];cs=3;
+ sc.className="mascot";sc.innerHTML=renderAs(g.a,"happy",g.w,null);
+ $("frName").textContent=SPE[g.a]+" "+NAMES[lang][g.a];
+ $("frMsg").textContent=LL("¡Tócalo para que baile! Escoge su ropa:","Tap to make it dance! Pick its outfit:");
+ sc.onclick=function(){sc.className="mascot";void sc.offsetWidth;sc.className="mascot dance";critter(g.a,1+rnd(3)*.15)};
+ var d='<div class="tabs"><button data-o="none" style="font-size:1.3rem;min-height:44px;padding:4px 12px;background:'+(!g.w?'var(--green)':'var(--purple)')+'">🚫</button>';
+ ALLC.forEach(function(c,k){if(k<grads.length)d+='<button data-o="'+c.id+'" style="font-size:1.4rem;min-height:44px;padding:4px 12px;background:'+(g.w===c.id?'var(--green)':'var(--purple)')+'">'+c.e+'</button>'});
+ dr.innerHTML=d+'</div>';dr.className="ch";
+ dr.querySelectorAll("[data-o]").forEach(function(b){b.onclick=function(){var o=b.getAttribute("data-o");g.w=o==="none"?null:o;save();drawFree()}})}
+function goMenu(){try{speechSynthesis.cancel()}catch(e){}go("menu")}
+$("menuBtn").onclick=goMenu;$("frBk").onclick=function(){go("menu")};
+$("mnPlay").onclick=function(){go(pet!==null?"home":(grads.length>=10?"party":"pick"))};
+$("mnPets").onclick=function(){go("free")};
+$("mnWard").onclick=function(){go("free")};
+$("mnHab").onclick=function(){go("hab")};
+(function(){var tm=null,rb=$("mnReset");function stop(){if(tm){clearTimeout(tm);tm=null}}rb.onpointerdown=function(){stop();tm=setTimeout(resetAll,1800)};rb.onpointerup=stop;rb.onpointerleave=stop;rb.onpointercancel=stop})();
 load();applyLang();$("snd").textContent=snd?"🔊":"🔇";go(!gend?"who":pet===null?(grads.length>=10?"hab":"pick"):"home");
 })();
 </script>
